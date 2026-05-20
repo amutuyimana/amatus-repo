@@ -1,1 +1,11 @@
+backup:
+  source_directory: /var/www/html
+  destination_directory: /backup/daily
+  retention_days: 14
+  compression: true
 
+schedule:
+  daily_backup: "02:00"
+
+notifications:
+  email: admin@example.com
