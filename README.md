@@ -1,7 +1,7 @@
 # Enterprise Server Administration Toolset
 
 ## Overview
-This repository contains practical system administration and automation scripts designed for enterprise ICT infrastructure management, deployment support, backup automation, and operational monitoring.
+This repository contains practical system administration samples, infrastructure configuration templates, automation scripts, backup configurations, and operational documentation relevant to enterprise ICT environments.
 
 ## Features
 - Linux server hardening
