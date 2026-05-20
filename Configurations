@@ -1,3 +1,5 @@
+
+#BACKUP_CONFIGS
 backup:
   source_directory: /var/www/html
   destination_directory: /backup/daily
@@ -9,3 +11,14 @@ schedule:
 
 notifications:
   email: admin@example.com
+
+
+
+#SSH_HARDENING 
+PermitRootLogin no
+PasswordAuthentication no
+PermitEmptyPasswords no
+MaxAuthTries 3
+ClientAliveInterval 300
+ClientAliveCountMax 0
+X11Forwarding no
