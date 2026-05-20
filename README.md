@@ -1,4 +1,4 @@
-# Enterprise Server Administration Toolkit
+# Enterprise Server Administration Toolset
 
 ## Overview
 This repository contains practical system administration and automation scripts designed for enterprise ICT infrastructure management, deployment support, backup automation, and operational monitoring.
